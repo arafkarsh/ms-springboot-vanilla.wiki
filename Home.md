@@ -4,6 +4,8 @@ Cloud-native technologies enable organizations to design and operate highly scal
 
 These methodologies foster the development of robust, maintainable, and transparent, loosely coupled systems. When paired with advanced automation, they empower engineers to implement impactful changes with speed and precision, significantly reducing effort and operational friction.
 
+![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*kZ8ngE-nZuKOmTfZtb3Irw.jpeg)
+
 1. [Java 23, SpringBoot 3.3.4 & Jakarta 10 — Part 1](https://arafkarsh.medium.com/java-23-springboot-3-3-4-jakarta-10-125bc815d6c1)
 2. [Java 23, SpringBoot 3.3.4: AOP Exception Handling — Part 2](https://arafkarsh.medium.com/java-23-springboot-3-3-4-aop-exception-handling-part-2-e6adc86c8a26)
 3. [Java 23, SpringBoot 3.3.4: Logback Setup — Part 3](https://arafkarsh.medium.com/java-23-springboot-3-3-4-logback-setup-part-3-c2ffe2d0a358)
@@ -16,3 +18,5 @@ These methodologies foster the development of robust, maintainable, and transpar
 10. [Java 23, SpringBoot 3.3.4: AOP: Spring Security — Part 10 Coming Soon
 11. [Java 23, SpringBoot 3.3.4: CRUD — Part 11 Coming Soon
 12. [Java 23, SpringBoot 3.3.4: CRUD Queries & Page Sort — Part 12 Coming Soon
+
+
