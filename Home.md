@@ -1,4 +1,8 @@
-Welcome to the ms-springboot-334-vanilla wiki!
+Welcome to the ms-springboot-vanilla wiki!
+
+Cloud-native technologies enable organizations to design and operate highly scalable applications within contemporary, dynamic ecosystems, including public, private, and hybrid cloud environments. This paradigm is embodied by tools and practices such as containers, service meshes, microservices architecture, immutable infrastructure, and declarative APIs.
+
+These methodologies foster the development of robust, maintainable, and transparent, loosely coupled systems. When paired with advanced automation, they empower engineers to implement impactful changes with speed and precision, significantly reducing effort and operational friction.
 
 1. [Java 23, SpringBoot 3.3.4 & Jakarta 10 — Part 1](https://arafkarsh.medium.com/java-23-springboot-3-3-4-jakarta-10-125bc815d6c1)
 2. [Java 23, SpringBoot 3.3.4: AOP Exception Handling — Part 2](https://arafkarsh.medium.com/java-23-springboot-3-3-4-aop-exception-handling-part-2-e6adc86c8a26)
